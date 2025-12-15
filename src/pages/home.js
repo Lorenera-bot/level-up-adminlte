@@ -1,15 +1,21 @@
 import React from 'react';
 import NavBarPrincipal from './components/navbar';
 import SideMenu from './components/sidemenu';
-import Inicio from './components/inicio';
+import Footer from './components/footer';
+import Banner from './components/banner';
+import ProductosDestacados from './components/productos_destacados';
+
 
 function Home() {
     return (
         <div>
-            <NavBarPrincipal/>
-             <SideMenu/>
-             <Inicio/>
+            <NavBarPrincipal />
+            <SideMenu />
+            <Banner />
+            <ProductosDestacados />
+            <Footer />
         </div>
+
 
     );
 }

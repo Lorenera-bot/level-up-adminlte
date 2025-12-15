@@ -13,14 +13,16 @@ function ListaProductos() {
     }, []);
 
     return (
+
         <section className="content-wrapper">
             <div className="container-fluid">
                 <div className="row">
                     <div className="col-12">
+                        <div style={{ height: '30px' }}></div>
                         <div className="card card-primary">
                             <div className="card-header">
                                 <h1 className="card-title">-Productos-</h1>
-                            </div>
+                            </div>                             
 
                             <div className="card-body">
 

@@ -13,10 +13,7 @@ function Inicio() {
                             <h1 className="m-0">Level-Up Gamer</h1>
                         </div>{/* /.col */}
                         <div className="col-sm-6">
-                            <ol className="breadcrumb float-sm-right">
-                                <li className="breadcrumb-item"><a href="#">Home</a></li>
-
-                            </ol>
+                          
                         </div>{/* /.col */}
                     </div>{/* /.row */}
                 </div>{/* /.container-fluid */}

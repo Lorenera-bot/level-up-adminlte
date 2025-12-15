@@ -43,14 +43,6 @@ function Dashboard() {
                         <div className="col-sm-6">
                             <h1 className="m-0">Reporte Ventas</h1>
                         </div>
-                        <div className="col-sm-6">
-                            <ol className="breadcrumb float-sm-right">
-                                <li className="breadcrumb-item">
-                                    <Link to="/">Home</Link>
-                                </li>
-                                <li className="breadcrumb-item active">Reporte Ventas</li>
-                            </ol>
-                        </div>
                     </div>
                 </div>
             </div>
@@ -63,7 +55,7 @@ function Dashboard() {
                         <div className="card">
                             <div className="card-header border-0">
                                 <h3 className="card-title">Productos</h3>
-                                
+
                             </div>
 
                             <div className="card-body table-responsive p-0">

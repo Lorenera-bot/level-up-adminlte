@@ -220,12 +220,23 @@ body {
     background-color: #0c3865 !important;
     /* Azul más oscuro */
     border-right: 3px solid #1e8fff !important;
+    height: 100vh !important;
+    top: 0 !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    position: fixed !important; 
+}
+.sidebar {
+    min-height: 100% !important;
+    height: 100% !important;
+    display: flex !important;
+    flex-direction: column !important;
 }
 
 .sidebar-dark-primary .brand-link {
     background-color: #0c3865 !important;
     /* Azul más oscuro */
-    
+
 }
 
 .sidebar-dark-primary .brand-link .brand-text {
@@ -238,7 +249,7 @@ body {
     background-color: #1E90FF !important;
     /* Celeste para activo */
     color: #FFFFFF !important;
-    border-left: 4px solid #1e8fff  !important;
+    border-left: 4px solid #1e8fff !important;
 }
 
 .sidebar-dark-primary .nav-sidebar .nav-link {
@@ -539,11 +550,11 @@ body {
     .card-solid h1 {
         font-size: 2rem !important;
     }
-    
+
     .card-solid h3 {
         font-size: 1.5rem !important;
     }
-    
+
     .product-image {
         max-height: 400px !important;
     }
@@ -553,18 +564,18 @@ body {
     .card-solid .card-body {
         padding: 20px !important;
     }
-    
+
     .btn-primary.btn-lg,
     .btn-default.btn-lg {
         width: 100% !important;
         margin-bottom: 15px !important;
         justify-content: center !important;
     }
-    
+
     .product-share {
         gap: 15px !important;
     }
-    
+
     .product-share i {
         font-size: 1.5rem !important;
     }
@@ -574,21 +585,21 @@ body {
     .card-solid h1 {
         font-size: 1.5rem !important;
     }
-    
+
     .product-image {
         max-height: 300px !important;
         padding: 10px !important;
     }
-    
+
     .bg-gray h2 {
         font-size: 2rem !important;
     }
-    
+
     .nav-tabs .nav-link {
         padding: 8px 15px !important;
         font-size: 0.9rem !important;
     }
-    
+
     .tab-content {
         padding: 20px !important;
     }
@@ -600,4 +611,160 @@ body {
     border: 2px solid #1e8fff !important;
     border-radius: 10px !important;
     overflow: hidden !important;
+}
+
+.whatsapp-fixed {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+    animation: pulse 1.5s infinite;
+}
+
+.whatsapp-fixed a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #25D366;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 50px;
+    box-shadow: 0 4px 10px rgba(37, 211, 102, 0.4);
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.whatsapp-fixed a:hover {
+    background-color: #128C7E;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(37, 211, 102, 0.5);
+}
+
+.whatsapp-fixed i {
+    font-size: 1.2rem;
+}
+
+.titulo-principal {
+    font-family: "Orbitron", sans-serif;
+    font-weight: 700;
+    color: #39FF14;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.subtitulo-principal {
+    font-family: "Orbitron", sans-serif;
+    font-weight: 500;
+    color: #39FF14;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 1.1rem;
+}
+
+
+/* Estilos gaming para InformacionProducto */
+.producto-gaming {
+    background: #0c3865a3 !important;
+    color: white !important;
+    border: 2px solid #1e8fff8a !important;
+    border-radius: 15px !important;
+    overflow: hidden !important;
+    margin-bottom: 20px;
+}
+
+.card-title-gaming {
+    font-family: "Orbitron", sans-serif !important;
+    font-weight: 700 !important;
+    ;
+    color: white !important;
+    ;
+    min-height: 60px !important;
+    ;
+    display: flex !important;
+    ;
+    align-items: center !important;
+    ;
+    justify-content: center !important;
+    ;
+    text-align: center !important;
+    ;
+    padding: 10px !important;
+    ;
+}
+
+.card-text-gaming {
+    flex-grow: 1;
+    color: #666666 !important;
+    text-align: center !important;
+    ;
+    padding: 0 15px !important;
+    ;
+}
+
+.card-img-gaming {
+    width: 100% !important;
+    ;
+    height: 250px !important;
+    ;
+    object-fit: contain !important;
+    ;
+    padding: 15px !important;
+    ;
+    border-radius: 20px !important;
+    ;
+}
+
+.btn-gaming {
+    background-color: #39FF14 !important;
+    border-radius: 10px !important;
+    margin-top: auto;
+    color: white !important;
+    margin: 20px auto !important;
+    ;
+    display: block !important;
+    ;
+    width: 80%;
+}
+
+.btn-gaming:hover {
+    background-color: #32cd32 !important;
+    color: #000000 !important;
+}
+
+.card-body-gaming {
+    display: flex !important;
+    ;
+    flex-direction: column !important;
+    ;
+    text-align: center !important;
+    ;
+    padding: 20px 15px !important;
+    ;
+}
+
+/* Estilos para el título principal */
+.titulo-principal {
+    font-family: "Orbitron", sans-serif;
+    font-weight: 700;
+    color: #39FF14;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitulo-principal {
+    font-family: "Orbitron", sans-serif;
+    font-weight: 500;
+    color: #39FF14;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Ajustes para CardGroup */
+.card-group-gaming {
+    gap: 20px !important;
+    ;
+    margin-top: 20px !important;
+    ;
 }

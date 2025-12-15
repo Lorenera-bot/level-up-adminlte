@@ -51,47 +51,10 @@ function Sidebar() {
               </Link>
             </li>
 
-            <li className="nav-item has-treeview">
-              <a href="#" className="nav-link">
-                <i className="nav-icon fas fa-th-large"></i>
-                <p>
-                  Categorías
-                  <i className="right fas fa-angle-left"></i>
-                </p>
-              </a>
-              <ul className="nav nav-treeview">
-                <li className="nav-item">
-                  <Link to="/categoria/consolas" className="nav-link">
-                    <i className="far fa-circle nav-icon"></i>
-                    <p>Consolas</p>
-                  </Link>
-                </li>
-                <li className="nav-item">
-                  <Link to="/categoria/perifericos" className="nav-link">
-                    <i className="far fa-circle nav-icon"></i>
-                    <p>Periféricos</p>
-                  </Link>
-                </li>
-                <li className="nav-item">
-                  <Link to="/categoria/sillas" className="nav-link">
-                    <i className="far fa-circle nav-icon"></i>
-                    <p>Sillas Gamer</p>
-                  </Link>
-                </li>
-              </ul>
-            </li>
-
             <li className="nav-item">
               <Link to="/reportes" className="nav-link">
                 <i className="nav-icon fas fa-chart-line"></i>
                 <p>Reportes de Ventas</p>
-              </Link>
-            </li>
-
-            <li className="nav-item">
-              <Link to="/configuracion" className="nav-link">
-                <i className="nav-icon fas fa-cog"></i>
-                <p>Configuración</p>
               </Link>
             </li>
 
